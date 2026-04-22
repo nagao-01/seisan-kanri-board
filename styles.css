@@ -1,0 +1,215 @@
+:root {
+  color-scheme: light;
+  --ink: #1d2633;
+  --line: #cfd7df;
+  --header: #27364a;
+  --accent: #0f766e;
+  --page: #eef2f5;
+  --muted: #667085;
+  --shadow: 0 10px 28px rgba(31, 41, 55, 0.12);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  overflow: hidden;
+}
+
+body {
+  margin: 0;
+  background: var(--page);
+  color: var(--ink);
+  font-size: 0.86rem;
+  font-family:
+    "Yu Gothic",
+    "Hiragino Kaku Gothic ProN",
+    Meiryo,
+    system-ui,
+    sans-serif;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+.production-board {
+  height: 100vh;
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr);
+  overflow: hidden;
+}
+
+.board-header {
+  background: var(--header);
+  color: #fff;
+  display: grid;
+  grid-template-columns: minmax(260px, 1fr) minmax(330px, 1.1fr) auto minmax(320px, 1.1fr);
+  gap: 12px;
+  padding: 6px 12px;
+  align-items: stretch;
+  box-shadow: var(--shadow);
+}
+
+.title-area,
+.search-area,
+.action-area,
+.approval-area {
+  min-width: 0;
+}
+
+.title-area {
+  display: flex;
+  align-items: center;
+}
+
+h1 {
+  margin: 0;
+  font-size: 1.25rem;
+  line-height: 1.1;
+  letter-spacing: 0;
+}
+
+label {
+  display: grid;
+  gap: 6px;
+  min-width: 0;
+}
+
+label > span,
+.approval-cell span {
+  color: var(--muted);
+  font-size: 0.72rem;
+  font-weight: 700;
+}
+
+.board-header label > span,
+.approval-cell span {
+  color: #d6dee8;
+}
+
+input,
+select {
+  width: 100%;
+  min-height: 26px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: #fff;
+  color: var(--ink);
+  padding: 3px 7px;
+  outline: none;
+}
+
+input:focus,
+select:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px rgba(15, 118, 110, 0.18);
+}
+
+.search-area {
+  display: grid;
+  grid-template-columns: minmax(140px, 1.2fr) repeat(2, minmax(90px, 0.8fr));
+  gap: 10px;
+}
+
+.action-area {
+  display: grid;
+  grid-template-columns: repeat(3, 36px) minmax(96px, auto);
+  align-content: end;
+  gap: 6px;
+}
+
+.icon-button,
+.primary-button {
+  border: 0;
+  border-radius: 6px;
+  min-height: 26px;
+  font-weight: 700;
+}
+
+.icon-button {
+  background: #e6edf5;
+  color: var(--ink);
+  font-size: 1.02rem;
+}
+
+.primary-button {
+  background: var(--accent);
+  color: #fff;
+  padding: 0 10px;
+  white-space: nowrap;
+}
+
+.approval-area {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(64px, 1fr));
+  gap: 6px;
+}
+
+.approval-cell {
+  min-height: 34px;
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.24);
+  border-radius: 6px;
+  display: grid;
+  place-items: center;
+  padding: 5px 6px;
+  text-align: center;
+}
+
+.approval-cell strong {
+  font-size: 0.84rem;
+}
+
+.approval-cell.pending strong {
+  color: #fde68a;
+}
+
+.line-frame {
+  width: 100%;
+  height: 100%;
+  min-width: 0;
+  min-height: 0;
+  border: 0;
+  display: block;
+}
+
+@media (max-width: 1120px) {
+  .board-header {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .action-area,
+  .approval-area {
+    align-self: end;
+  }
+}
+
+@media (max-width: 760px) {
+  .board-header {
+    grid-template-columns: 1fr;
+    padding-left: 14px;
+    padding-right: 14px;
+  }
+
+  .search-area {
+    grid-template-columns: 1fr;
+  }
+
+  .action-area {
+    grid-template-columns: repeat(3, 36px) minmax(0, 1fr);
+  }
+
+  .approval-area {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}

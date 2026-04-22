@@ -1,0 +1,73 @@
+﻿<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>1Aフロントライン 生産管理板</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="production-board" aria-label="生産管理板">
+      <header class="board-header">
+        <section class="title-area" aria-label="画面情報">
+          <div>
+            <h1>1Aフロントライン 生産管理板</h1>
+          </div>
+        </section>
+
+        <section class="search-area" aria-label="検索項目">
+          <label>
+            <span>年月日</span>
+            <input id="searchDate" type="date" value="2026-04-22" />
+          </label>
+          <label>
+            <span>直</span>
+            <select id="shift">
+              <option>1直</option>
+              <option selected>2直</option>
+              <option>3直</option>
+              <option>常昼</option>
+            </select>
+          </label>
+          <label>
+            <span>班</span>
+            <select id="team">
+              <option>A班</option>
+              <option selected>B班</option>
+              <option>C班</option>
+              <option>D班</option>
+            </select>
+          </label>
+        </section>
+
+        <section class="action-area" aria-label="操作">
+          <button type="button" class="icon-button" title="検索" aria-label="検索">🔍</button>
+          <button type="button" class="icon-button" title="保存" aria-label="保存">💾</button>
+          <button type="button" class="icon-button" title="印刷" aria-label="印刷">🖨</button>
+          <button type="button" class="primary-button">承認依頼</button>
+        </section>
+
+        <section class="approval-area" aria-label="承認欄">
+          <div class="approval-cell">
+            <span>課室長</span>
+            <strong>未承認</strong>
+          </div>
+          <div class="approval-cell">
+            <span>工長</span>
+            <strong>佐藤</strong>
+          </div>
+          <div class="approval-cell">
+            <span>職長</span>
+            <strong>鈴木</strong>
+          </div>
+          <div class="approval-cell pending">
+            <span>記入者</span>
+            <strong>山田</strong>
+          </div>
+        </section>
+      </header>
+
+      <iframe class="line-frame" src="1/index.html" title="ライン1 生産管理板"></iframe>
+    </main>
+  </body>
+</html>

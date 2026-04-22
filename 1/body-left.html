@@ -1,0 +1,248 @@
+﻿        <section class="main-panel" aria-label="時間別計画実績入力欄">
+          <div class="table-wrap">
+            <table class="time-table">
+              <colgroup>
+                <col class="col-term" />
+                <col class="col-compact" />
+                <col class="col-compact" />
+                <col class="col-compact" />
+                <col class="col-compact" />
+                <col class="col-compact" />
+                <col class="col-compact" />
+                <col class="col-compact" />
+                <col class="col-stop-time" />
+                <col class="col-stop-detail" />
+                <col class="col-stop-detail" />
+                <col class="col-stop-detail" />
+                <col class="col-stop-detail" />
+                <col class="col-stop-detail" />
+                <col class="col-stamp" />
+                <col class="col-stamp" />
+              </colgroup>
+              <thead>
+                <tr>
+                  <th rowspan="2">ターム</th>
+                  <th rowspan="2">開始時間</th>
+                  <th rowspan="2">終了時間</th>
+                  <th rowspan="2">計画台数</th>
+                  <th rowspan="2">生産実績</th>
+                  <th rowspan="2">進度</th>
+                  <th rowspan="2">停止</th>
+                  <th rowspan="2">品種切替</th>
+                  <th colspan="6" class="group-header">停止内容</th>
+                  <th rowspan="2">職長<br />1回/H</th>
+                  <th rowspan="2">工長<br />1回/2H</th>
+                </tr>
+                <tr>
+                  <th>時間</th>
+                  <th>現象</th>
+                  <th>発生要因</th>
+                  <th>処置</th>
+                  <th>対策方法</th>
+                  <th>備考</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td class="term-index">1</td>
+                  <td><input class="clock-input" type="text" value="08:00" inputmode="numeric" /></td>
+                  <td><input class="clock-input" type="text" value="09:00" inputmode="numeric" /></td>
+                  <td><input class="term-plan" type="number" min="0" value="100" /></td>
+                  <td><input class="term-actual" type="number" min="0" value="96" /></td>
+                  <td><span class="term-progress">-4</span></td>
+                  <td><input type="text" value="0分" /></td>
+                  <td><input type="text" value="0分" /></td>
+                  <td><input type="text" /></td>
+                  <td><input type="text" /></td>
+                  <td><input type="text" /></td>
+                  <td><input type="text" /></td>
+                  <td><input type="text" /></td>
+                  <td><input type="text" /></td>
+                  <td><input class="confirm-input" type="text" /></td>
+                  <td><input class="confirm-input" type="text" /></td>
+                </tr>
+                <tr>
+                  <td class="term-index">2</td>
+                  <td><input class="clock-input" type="text" value="09:00" inputmode="numeric" /></td>
+                  <td><input class="clock-input" type="text" value="10:00" inputmode="numeric" /></td>
+                  <td><input class="term-plan" type="number" min="0" value="100" /></td>
+                  <td><input class="term-actual" type="number" min="0" value="98" /></td>
+                  <td><span class="term-progress">-2</span></td>
+                  <td><input type="text" value="0分" /></td>
+                  <td><input type="text" value="0分" /></td>
+                  <td><input type="text" /></td>
+                  <td><input type="text" /></td>
+                  <td><input type="text" /></td>
+                  <td><input type="text" /></td>
+                  <td><input type="text" /></td>
+                  <td><input type="text" /></td>
+                  <td><input class="confirm-input" type="text" /></td>
+                  <td><input class="confirm-input" type="text" /></td>
+                </tr>
+                <tr>
+                  <td class="term-index">3</td>
+                  <td><input class="clock-input" type="text" value="10:00" inputmode="numeric" /></td>
+                  <td><input class="clock-input" type="text" value="11:00" inputmode="numeric" /></td>
+                  <td><input class="term-plan" type="number" min="0" value="100" /></td>
+                  <td><input class="term-actual" type="number" min="0" value="92" /></td>
+                  <td><span class="term-progress">-8</span></td>
+                  <td><input type="text" value="5分" /></td>
+                  <td><input type="text" value="0分" /></td>
+                  <td><input type="text" value="5分" /></td>
+                  <td><input type="text" value="チョコ停" /></td>
+                  <td><input type="text" value="部材待ち" /></td>
+                  <td><input type="text" value="供給確認" /></td>
+                  <td><input type="text" value="投入順見直し" /></td>
+                  <td><input type="text" /></td>
+                  <td><input class="confirm-input" type="text" /></td>
+                  <td><input class="confirm-input" type="text" /></td>
+                </tr>
+                <tr>
+                  <td class="term-index">4</td>
+                  <td><input class="clock-input" type="text" value="11:00" inputmode="numeric" /></td>
+                  <td><input class="clock-input" type="text" value="12:00" inputmode="numeric" /></td>
+                  <td><input class="term-plan" type="number" min="0" value="100" /></td>
+                  <td><input class="term-actual" type="number" min="0" value="100" /></td>
+                  <td><span class="term-progress">0</span></td>
+                  <td><input type="text" value="0分" /></td>
+                  <td><input type="text" value="0分" /></td>
+                  <td><input type="text" /></td>
+                  <td><input type="text" /></td>
+                  <td><input type="text" /></td>
+                  <td><input type="text" /></td>
+                  <td><input type="text" /></td>
+                  <td><input type="text" /></td>
+                  <td><input class="confirm-input" type="text" /></td>
+                  <td><input class="confirm-input" type="text" /></td>
+                </tr>
+                <tr>
+                  <td class="term-index">5</td>
+                  <td><input class="clock-input" type="text" value="12:00" inputmode="numeric" /></td>
+                  <td><input class="clock-input" type="text" value="13:00" inputmode="numeric" /></td>
+                  <td><input class="term-plan" type="number" min="0" value="80" /></td>
+                  <td><input class="term-actual" type="number" min="0" value="74" /></td>
+                  <td><span class="term-progress">-6</span></td>
+                  <td><input type="text" value="0分" /></td>
+                  <td><input type="text" value="0分" /></td>
+                  <td><input type="text" /></td>
+                  <td><input type="text" /></td>
+                  <td><input type="text" /></td>
+                  <td><input type="text" /></td>
+                  <td><input type="text" /></td>
+                  <td><input type="text" /></td>
+                  <td><input class="confirm-input" type="text" /></td>
+                  <td><input class="confirm-input" type="text" /></td>
+                </tr>
+                <tr>
+                  <td class="term-index">6</td>
+                  <td><input class="clock-input" type="text" value="13:00" inputmode="numeric" /></td>
+                  <td><input class="clock-input" type="text" value="14:00" inputmode="numeric" /></td>
+                  <td><input class="term-plan" type="number" min="0" value="100" /></td>
+                  <td><input class="term-actual" type="number" min="0" value="95" /></td>
+                  <td><span class="term-progress">-5</span></td>
+                  <td><input type="text" value="3分" /></td>
+                  <td><input type="text" value="0分" /></td>
+                  <td><input type="text" value="3分" /></td>
+                  <td><input type="text" value="設備停止" /></td>
+                  <td><input type="text" value="センサ調整" /></td>
+                  <td><input type="text" value="復旧" /></td>
+                  <td><input type="text" value="始業点検追加" /></td>
+                  <td><input type="text" /></td>
+                  <td><input class="confirm-input" type="text" /></td>
+                  <td><input class="confirm-input" type="text" /></td>
+                </tr>
+                <tr>
+                  <td class="term-index">7</td>
+                  <td><input class="clock-input" type="text" value="14:00" inputmode="numeric" /></td>
+                  <td><input class="clock-input" type="text" value="15:00" inputmode="numeric" /></td>
+                  <td><input class="term-plan" type="number" min="0" value="100" /></td>
+                  <td><input class="term-actual" type="number" min="0" value="99" /></td>
+                  <td><span class="term-progress">-1</span></td>
+                  <td><input type="text" value="0分" /></td>
+                  <td><input type="text" value="0分" /></td>
+                  <td><input type="text" /></td>
+                  <td><input type="text" /></td>
+                  <td><input type="text" /></td>
+                  <td><input type="text" /></td>
+                  <td><input type="text" /></td>
+                  <td><input type="text" /></td>
+                  <td><input class="confirm-input" type="text" /></td>
+                  <td><input class="confirm-input" type="text" /></td>
+                </tr>
+                <tr>
+                  <td class="term-index">8</td>
+                  <td><input class="clock-input" type="text" value="15:00" inputmode="numeric" /></td>
+                  <td><input class="clock-input" type="text" value="16:00" inputmode="numeric" /></td>
+                  <td><input class="term-plan" type="number" min="0" value="100" /></td>
+                  <td><input class="term-actual" type="number" min="0" value="94" /></td>
+                  <td><span class="term-progress">-6</span></td>
+                  <td><input type="text" value="0分" /></td>
+                  <td><input type="text" value="0分" /></td>
+                  <td><input type="text" /></td>
+                  <td><input type="text" /></td>
+                  <td><input type="text" /></td>
+                  <td><input type="text" /></td>
+                  <td><input type="text" /></td>
+                  <td><input type="text" /></td>
+                  <td><input class="confirm-input" type="text" /></td>
+                  <td><input class="confirm-input" type="text" /></td>
+                </tr>
+                <tr>
+                  <td class="term-index">9</td>
+                  <td><input class="clock-input" type="text" value="16:00" inputmode="numeric" /></td>
+                  <td><input class="clock-input" type="text" value="17:00" inputmode="numeric" /></td>
+                  <td><input class="term-plan" type="number" min="0" value="100" /></td>
+                  <td><input class="term-actual" type="number" min="0" value="91" /></td>
+                  <td><span class="term-progress">-9</span></td>
+                  <td><input type="text" value="4分" /></td>
+                  <td><input type="text" value="4分" /></td>
+                  <td><input type="text" value="4分" /></td>
+                  <td><input type="text" value="段取延長" /></td>
+                  <td><input type="text" value="治具確認" /></td>
+                  <td><input type="text" value="条件再設定" /></td>
+                  <td><input type="text" value="手順書確認" /></td>
+                  <td><input type="text" /></td>
+                  <td><input class="confirm-input" type="text" /></td>
+                  <td><input class="confirm-input" type="text" /></td>
+                </tr>
+                <tr>
+                  <td class="term-index">10</td>
+                  <td><input class="clock-input" type="text" value="17:00" inputmode="numeric" /></td>
+                  <td><input class="clock-input" type="text" value="18:00" inputmode="numeric" /></td>
+                  <td><input class="term-plan" type="number" min="0" value="100" /></td>
+                  <td><input class="term-actual" type="number" min="0" value="96" /></td>
+                  <td><span class="term-progress">-4</span></td>
+                  <td><input type="text" value="0分" /></td>
+                  <td><input type="text" value="0分" /></td>
+                  <td><input type="text" /></td>
+                  <td><input type="text" /></td>
+                  <td><input type="text" /></td>
+                  <td><input type="text" /></td>
+                  <td><input type="text" /></td>
+                  <td><input type="text" /></td>
+                  <td><input class="confirm-input" type="text" /></td>
+                  <td><input class="confirm-input" type="text" /></td>
+                </tr>
+                <tr>
+                  <td class="term-index">11</td>
+                  <td><input class="clock-input" type="text" value="18:00" inputmode="numeric" /></td>
+                  <td><input class="clock-input" type="text" value="19:00" inputmode="numeric" /></td>
+                  <td><input class="term-plan" type="number" min="0" value="70" /></td>
+                  <td><input class="term-actual" type="number" min="0" value="0" /></td>
+                  <td><span class="term-progress">-70</span></td>
+                  <td><input type="text" /></td>
+                  <td><input type="text" value="0分" /></td>
+                  <td><input type="text" /></td>
+                  <td><input type="text" /></td>
+                  <td><input type="text" /></td>
+                  <td><input type="text" /></td>
+                  <td><input type="text" /></td>
+                  <td><input type="text" /></td>
+                  <td><input class="confirm-input" type="text" /></td>
+                  <td><input class="confirm-input" type="text" /></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
